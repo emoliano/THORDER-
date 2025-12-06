@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instalaciones Hidrosanitarias</title>
+  <link rel="stylesheet" href="../estilo/es.css">
+  <link rel="stylesheet" href="horizonte.css">
+</head>
+<body>
+
+  <section id="horizonte">
+    <h1>Instalaciones Hidrosanitarias</h1>
+
+    <!-- 🖼️ CARRUSEL DE IMÁGENES -->
+    <div class="carousel">
+      <div class="slides">
+        <img src="../imgs/image.png" alt="Tuberías hidrosanitarias">
+        <img src="../imgs/image copy.png" alt="Plano hidrosanitario">
+        <img src="../imgs/hidro3.jpeg" alt="Conexión hidráulica">
+        <img src="../imgs/hidro4.jpeg" alt="Red sanitaria">
+      </div>
+      <button class="prev" onclick="moveSlide(-1)">❮</button>
+      <button class="next" onclick="moveSlide(1)">❯</button>
+    </div>
+
+    <p>
+     
+Instalación hidráulica para mueble de baño (Lavabo, tasa de baño, mingitorio, regadera)
+
+Pza.
+
+$400 menor
+$650 mayor
+<p>
+Instalación sanitaria para mueble de baño (Lavabo, tasa de baño, mingitorio, coladera)
+
+Pza.
+
+$300 menor
+$600 mayor
+<p>
+Instalación hidráulica para lavadero, lavadora o tarja.
+
+Pza.
+
+$400 menor
+$650 mayor
+<p>
+
+
+Pza.
+
+$300 menor
+$600 mayor
+
+    </p>
+
+    <ul style="text-align: left; max-width: 500px;">
+      <li>💧 Distribución de agua potable</li>
+      <li>🚽 Sistema de drenaje sanitario y pluvial</li>
+      <li>🧰 Instalación y mantenimiento profesional</li>
+      <li>📏 Planos y diseño especializado</li>
+    </ul>
+
+    <a href="https://wa.me/6691271505?text=Hola%20quiero%20informes%20sobre%20instalaciones%20hidrosanitarias" target="_blank">
+      <button>
+        <img src="../imgs/wa.jpg" alt="WhatsApp">
+        Solicitar cotización
+      </button>
+    </a>
+
+    <br><br>
+    <a href="../index.html">
+      <button style="background-color: gray;">⬅ Volver al inicio</button>
+    </a>
+  </section>
+
+  <!-- SCRIPT del carrusel -->
+  <script>
+    let index = 0;
+    const slides = document.querySelectorAll('.slides img');
+
+    function showSlide(n) {
+      index += n;
+      if (index >= slides.length) index = 0;
+      if (index < 0) index = slides.length - 1;
+      slides.forEach((img, i) => {
+        img.style.display = i === index ? 'block' : 'none';
+      });
+    }
+
+    function moveSlide(n) {
+      showSlide(n);
+    }
+
+    showSlide(0);
+
+    // Cambio automático
+    setInterval(() => moveSlide(1), 4000);
+  </script>
+
+</body>
+</html>

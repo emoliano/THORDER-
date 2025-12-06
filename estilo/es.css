@@ -1,0 +1,121 @@
+/* ===== ESTILO GENERAL ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(135deg, #2b2e34, #1f2328);
+  color: #ffffff;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+.slides img {
+  width: 100%;
+  height: 60vh; /* 60% de la altura visible */
+  object-fit: cover;
+  display: none;
+  border-radius: 15px;
+  transition: opacity 1s ease-in-out;
+}
+
+/* ===== SECCIÓN PRINCIPAL ===== */
+#horizonte {
+  min-height: 100vh;
+  padding: 80px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== TÍTULOS ===== */
+h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  color: #00b4d8;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* ===== PÁRRAFOS ===== */
+p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  max-width: 700px;
+  margin-bottom: 30px;
+  color: #e5e5e5;
+}
+
+/* ===== LISTA DE CARACTERÍSTICAS ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+ul li {
+  font-size: 1.1em;
+  margin: 10px 0;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+ul li:hover {
+  background: rgba(0, 180, 216, 0.3);
+  transform: scale(1.03);
+}
+
+/* ===== BOTONES ===== */
+button {
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  margin: 10px;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #0077b6;
+  transform: scale(1.05);
+}
+
+/* ===== BOTÓN SECUNDARIO ===== */
+button[style*="gray"] {
+  background-color: #555;
+}
+
+button[style*="gray"]:hover {
+  background-color: #333;
+}
+
+/* ===== IMAGEN DEL BOTÓN ===== */
+button img {
+  width: 22px;
+  height: 22px;
+}
+
+/* ===== ENLACES ===== */
+a {
+  text-decoration: none;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+}
